@@ -1,4 +1,5 @@
 # MCP Content Summarizer Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/0xshellming/mcp-summarizer)](https://archestra.ai/mcp-catalog/0xshellming__mcp-summarizer)
 
 A Model Context Protocol (MCP) server that provides intelligent summarization capabilities for various types of content using Google's Gemini 1.5 Pro model. This server can help you generate concise summaries while maintaining key information from different content formats.
 
